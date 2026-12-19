@@ -3,34 +3,147 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy — Reverse Evolution</title>
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#07050b">
+  <title>Privacy Policy | Reverse Evolution</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Handjet:wght@400;600&family=PT+Mono&display=swap" rel="stylesheet">
   <style>
-    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; }
-    h1, h2 { color: #111; }
+    :root {
+      color-scheme: dark;
+      --k0: #07050b;
+      --k1: #0f0a17;
+      --k2: #1a1226;
+      --text: #c4c0d3;
+      --white: #f2f0f7;
+      --cream: #f6e7c8;
+      --gold: #e0b84a;
+      --gold-line: rgba(224, 184, 74, 0.5);
+      --red: #e0343a;
+      --red-dark: #a51c2b;
+      --disp: 'Handjet', 'Courier New', monospace;
+      --body: 'PT Mono', ui-monospace, Menlo, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--k0); }
+    body {
+      margin: 0;
+      padding: 56px 24px 96px;
+      font-family: var(--body);
+      font-size: 15px;
+      line-height: 1.75;
+      color: var(--text);
+      background: var(--k1);
+      -webkit-font-smoothing: antialiased;
+    }
+    main { max-width: 680px; margin: 0 auto; position: relative; z-index: 1; }
+
+    .tag {
+      display: inline-block;
+      margin: 0 0 20px;
+      padding: 4px 16px 8px;
+      font-family: var(--disp);
+      font-weight: 600;
+      font-size: 1.35rem;
+      line-height: 1;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--white);
+      background: linear-gradient(0deg, var(--red-dark) 0 4px, var(--red) 4px);
+    }
+    h1 {
+      margin: 0;
+      font-family: var(--disp);
+      font-weight: 600;
+      font-size: clamp(3rem, 13vw, 4.6rem);
+      line-height: 0.95;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--cream);
+      text-shadow: 3px 3px 0 var(--red-dark);
+    }
+
+    .meta {
+      display: grid;
+      grid-template-columns: max-content 1fr;
+      gap: 8px 28px;
+      margin: 32px 0 0;
+      padding: 0 0 28px;
+      border-bottom: 2px dotted var(--gold-line);
+    }
+    .meta dt { font-family: var(--disp); font-weight: 600; font-size: 1.25rem; line-height: 1.4; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); }
+    .meta dd { margin: 0; color: var(--white); overflow-wrap: anywhere; }
+
+    h2 {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      margin: 40px 0 12px;
+      font-family: var(--disp);
+      font-weight: 600;
+      font-size: 2rem;
+      line-height: 1;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--cream);
+    }
+    h2::before { content: ""; flex: none; width: 10px; height: 10px; background: var(--red); box-shadow: 2px 2px 0 var(--red-dark); transform: translateY(-3px); }
+    p { margin: 0 0 14px; }
+    p:last-child, ul:last-child { margin-bottom: 0; }
+    strong { color: var(--white); font-weight: 400; }
+    ul { margin: 0 0 14px; padding: 0; list-style: none; }
+    li { position: relative; margin-bottom: 14px; padding-left: 26px; }
+    li::before { content: ""; position: absolute; left: 4px; top: 0.7em; width: 7px; height: 7px; background: var(--red); }
+    a { color: var(--white); text-decoration: underline; text-decoration-color: var(--red); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+    code { font-family: var(--body); font-size: 0.95em; color: var(--cream); }
+    ::selection { background: var(--red); color: var(--white); }
+
+    @media (max-width: 560px) {
+      body { padding: 32px 20px 64px; font-size: 14px; }
+      .meta { grid-template-columns: 1fr; gap: 0; }
+      .meta dd { margin-bottom: 12px; }
+      h2 { font-size: 1.75rem; margin-top: 36px; }
+    }
   </style>
 </head>
 <body>
-  <h1>Privacy Policy — Reverse Evolution</h1>
-  <p><strong>Effective date:</strong> December 14, 2026</p>
-  <p><strong>Developer:</strong> Reverse gambit<br>
-     <strong>Contact:</strong> reversegambit05@gmail.com</p>
+  <main>
+    <div class="tag">Reverse Evolution</div>
+    <h1>Privacy Policy</h1>
+    <dl class="meta">
+      <dt>Effective date</dt><dd>December 19, 2026</dd>
+      <dt>Developer</dt><dd>Reverse gambit</dd>
+      <dt>Contact</dt><dd><a href="mailto:reversegambit05@gmail.com">reversegambit05@gmail.com</a></dd>
+    </dl>
 
-  <h2>1. Overview</h2>
-  <p>Reverse Evolution (<code>app.reverseevolution.game</code>) is an offline single-player game. No account or registration is required to play.</p>
+    <h2>1. Overview</h2>
+    <p>Reverse Evolution (<code>app.reverseevolution.game</code>) is a single-player game. No account or registration is required to play. The game itself does not ask for your name, email, phone number, location, contacts, photos or microphone.</p>
 
-  <h2>2. Data Collection</h2>
-  <p>The game itself does not collect, transmit, or share any personal data. Game progress and settings are stored locally on your device only.</p>
+    <h2>2. Game Data and Local Storage</h2>
+    <p>Game progress, saves and settings are stored locally on your device only. We do not upload them to any server. Uninstalling the game removes this local data.</p>
 
-  <h2>3. In-App Purchases</h2>
-  <p>Optional in-app purchases are processed securely by Google Play Billing. We do not receive or store your payment details. Google's handling of payment and transaction data is governed by the Google Privacy Policy.</p>
+    <h2>3. In-App Purchases</h2>
+    <p>Optional in-app purchases (including the purchase that removes advertisements) are processed through Google Play Billing. We do not receive or store your bank card or payment details. Google's handling of payment and transaction data is governed by the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>. You can restore previous purchases with the "Restore purchases" button in the shop.</p>
 
-  <h2>4. Advertising</h2>
-  <p>This version of the game contains no advertisements and no ad SDKs. If advertising is added in a future update, this Privacy Policy will be updated before that version is released.</p>
+    <h2>4. Advertising</h2>
+    <p>Unless you buy the ad-removal purchase, the game shows advertisements served by a third-party provider, <strong>Google AdMob</strong>.</p>
+    <ul>
+      <li>Google AdMob may collect and use your device's advertising identifier (Google Advertising ID), IP address and basic device and interaction information to serve, measure and improve ads and to prevent fraud.</li>
+      <li>For users in the European Economic Area (EEA) and the United Kingdom (UK), consent is requested before personalized advertising is shown. If you decline consent, only non-personalized ads are shown. You can change your choice later where the game offers it.</li>
+      <li>You can reset or limit your Advertising ID at any time in your Android device settings.</li>
+      <li>We do not sell your personal data and do not receive your advertising identifier ourselves; it is handled by Google.</li>
+      <li>Learn more in <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">How Google uses data in advertising</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</li>
+    </ul>
 
-  <h2>5. Age Requirement</h2>
-  <p>Reverse Evolution is intended for users aged 13 and older. We do not knowingly collect personal information from children under 13.</p>
+    <h2>5. Age Requirement</h2>
+    <p>Reverse Evolution is intended for users aged 13 and older. We do not knowingly collect personal information from children under 13.</p>
 
-  <h2>6. Contact</h2>
-  <p>If you have any questions about this Privacy Policy, please contact us at: reversegambit05@gmail.com</p>
+    <h2>6. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date.</p>
+
+    <h2>7. Contact</h2>
+    <p>If you have any questions about this Privacy Policy, please contact us at: reversegambit05@gmail.com</p>
+  </main>
 </body>
 </html>
